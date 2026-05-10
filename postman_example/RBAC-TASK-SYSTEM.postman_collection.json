@@ -1,0 +1,520 @@
+{
+  "info": {
+    "_postman_id": "b64d5481-719c-4bf7-a93b-2cafedda1b6a",
+    "name": "RBAC-TASK-SYSTEM",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "49833697",
+    "_collection_link": "https://go.postman.co/collection/49833697-b64d5481-719c-4bf7-a93b-2cafedda1b6a?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Auth",
+      "item": [
+        {
+          "name": "api/auth/register",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "Micheal John",
+                  "type": "text",
+                  "uuid": "73783367-9c0d-41e9-a51d-a454cf20d534"
+                },
+                {
+                  "key": "email",
+                  "value": "mj@gmail.com",
+                  "type": "text",
+                  "uuid": "9a2121ba-230d-486f-a225-807d78154443"
+                },
+                {
+                  "key": "password",
+                  "value": "1234",
+                  "type": "text",
+                  "uuid": "4023c133-373d-4704-97ea-aed9c5474cfc"
+                },
+                {
+                  "key": "phone",
+                  "value": "9804594487",
+                  "type": "text",
+                  "uuid": "d5416586-c9e3-4036-beeb-8377d57eb0bd"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "f8f4ac1e-1945-42ab-940f-c2ed2fdafe5f",
+                  "src": "/C:/Users/ASUS/OneDrive/Desktop/KILL THE BOY_ AND LET THE MAN  BE BORN__.jpeg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/auth/login",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"email\":\"john@gmail.com\",\r\n    \"password\":\"12345\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/auth/logout",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5000/api/auth/logout",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "User",
+      "item": [
+        {
+          "name": "api/user/update",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "43e57bcb-8c7b-4a5e-84cc-de942b08f26c",
+                  "src": "/C:/Users/ASUS/OneDrive/Desktop/images.jpeg",
+                  "disabled": true
+                },
+                {
+                  "key": "name",
+                  "value": "Samprit Shaw",
+                  "type": "text",
+                  "uuid": "2f3adfda-6047-4b60-ac58-a3ff82d786b2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/user/update/69ff4225c72e03547e33d75e",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "user",
+                "update",
+                "69ff4225c72e03547e33d75e"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/user/delete",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "43e57bcb-8c7b-4a5e-84cc-de942b08f26c",
+                  "src": "/C:/Users/ASUS/OneDrive/Desktop/images.jpeg",
+                  "disabled": true
+                },
+                {
+                  "key": "name",
+                  "value": "Samprit Roy",
+                  "type": "text",
+                  "uuid": "2f3adfda-6047-4b60-ac58-a3ff82d786b2"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/user/delete/69ff5533b302807e8ca2e354",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "user",
+                "delete",
+                "69ff5533b302807e8ca2e354"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/user/getuser",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "Sourov Naskar",
+                  "type": "text",
+                  "uuid": "73783367-9c0d-41e9-a51d-a454cf20d534"
+                },
+                {
+                  "key": "email",
+                  "value": "s@gmail.com",
+                  "type": "text",
+                  "uuid": "9a2121ba-230d-486f-a225-807d78154443"
+                },
+                {
+                  "key": "password",
+                  "value": "123",
+                  "type": "text",
+                  "uuid": "4023c133-373d-4704-97ea-aed9c5474cfc"
+                },
+                {
+                  "key": "phone",
+                  "value": "8420218754",
+                  "type": "text",
+                  "uuid": "d5416586-c9e3-4036-beeb-8377d57eb0bd"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "f8f4ac1e-1945-42ab-940f-c2ed2fdafe5f",
+                  "src": "/C:/Users/ASUS/OneDrive/Desktop/1209.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/user/getuser",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "user",
+                "getuser"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/user/toggle-status/",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/user/toggle-status/69ff4225c72e03547e33d75e",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "user",
+                "toggle-status",
+                "69ff4225c72e03547e33d75e"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Task",
+      "item": [
+        {
+          "name": "api/task/create",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "\r\n\r\n{\r\n  \"title\": \"Integrate Payment Gateway\",\r\n  \"description\": \"Add Razorpay payment integration in booking module\",\r\n  \"assignedTo\": \"69ff4225c72e03547e33d75e\",\r\n  \"priority\": \"High\",\r\n  \"dueDate\": \"2026-05-30\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/task/create",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "task",
+                "create"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/task/get",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Create Dashboard\",\r\n  \"description\": \"Build admin dashboard\",\r\n  \"assignedTo\": \"69ff4225c72e03547e33d75e\",\r\n  \"priority\": \"High\",\r\n  \"dueDate\": \"2026-05-20\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/task/get",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "task",
+                "get"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/task/update",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Create Dashboard\",\r\n  \"description\": \"Build admin dashboard and User dashboard\",\r\n  \"assignedTo\": \"69ff4225c72e03547e33d75e\",\r\n  \"priority\": \"High\",\r\n  \"dueDate\": \"2026-05-20\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/task/update/69ff9e3b66ff5cf5b40826eb",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "task",
+                "update",
+                "69ff9e3b66ff5cf5b40826eb"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/task/getbyid",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Create Dashboard\",\r\n  \"description\": \"Build admin dashboard\",\r\n  \"assignedTo\": \"69ff4225c72e03547e33d75e\",\r\n  \"priority\": \"High\",\r\n  \"dueDate\": \"2026-05-20\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/task/getbyid/6a002e2a616cd600937a58aa",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "task",
+                "getbyid",
+                "6a002e2a616cd600937a58aa"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "api/task/delete",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "DELETE",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n  \"title\": \"Create Dashboard\",\r\n  \"description\": \"Build admin dashboard\",\r\n  \"assignedTo\": \"69ff4225c72e03547e33d75e\",\r\n  \"priority\": \"High\",\r\n  \"dueDate\": \"2026-05-20\"\r\n}"
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/task/delete/6a002e2a616cd600937a58aa",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "task",
+                "delete",
+                "6a002e2a616cd600937a58aa"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "localhost:5000/api/task/update-status",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "PUT",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"status\": \"In Progress\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5000/api/task/update-status/69ff9e3b66ff5cf5b40826eb",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5000",
+              "path": [
+                "api",
+                "task",
+                "update-status",
+                "69ff9e3b66ff5cf5b40826eb"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
